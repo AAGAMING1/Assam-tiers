@@ -9,7 +9,7 @@ const MODES = ['NethPot', 'UHC', 'Sword', 'SMP-KIT', 'Axe'];
 const DEMO = [
   {id:'d1',player_name:'ExamplePlayer',minecraft_uuid:'',gamemode:'NethPot',tier:'HT1',region:'Global',notes:'Demo entry — replace in admin panel'},
   {id:'d2',player_name:'PvP_Champion',minecraft_uuid:'',gamemode:'Sword',tier:'LT2',region:'Asia',notes:'Demo entry — replace in admin panel'},
-  {id:'d3',player_name:'CrimsonKnight',minecraft_uuid:'',gamemode:'UHC',tier:'HT3',region:'Global',notes:'Demo entry — replace in admin panel'},
+  {id:'d3',player_name:'AssamKnight',minecraft_uuid:'',gamemode:'UHC',tier:'HT3',region:'Global',notes:'Demo entry — replace in admin panel'},
   {id:'d4',player_name:'BlockLegend',minecraft_uuid:'',gamemode:'Axe',tier:'LT3',region:'Asia',notes:'Demo entry — replace in admin panel'},
 ];
 const tierRank = t => ({HT1:1,LT1:2,HT2:3,LT2:4,HT3:5,LT3:6,HT4:7,LT4:8,HT5:9,LT5:10}[t] ?? 99);
@@ -87,7 +87,7 @@ export default function App() {
   return <div className="app-shell">
     <div className="ambient ambient-one"/><div className="ambient ambient-two"/>
     <header className="topbar">
-      <a className="brand" href="#"><span className="brand-mark"><Swords size={21}/></span><span>CRIMSON<span className="red">TIERS</span><small>COMMUNITY RANKINGS</small></span></a>
+      <a className="brand" href="#"><span className="brand-mark"><Swords size={21}/></span><span>Assam<span className="red">TIERS</span><small>COMMUNITY RANKINGS</small></span></a>
       <nav><a className="nav-active" href="#rankings">Rankings</a><a href="#about">About</a></nav>
       <button className="admin-btn" onClick={()=>setAdminOpen(true)}><Shield size={15}/>{isAdmin?'Admin panel':'Admin login'}</button>
     </header>
