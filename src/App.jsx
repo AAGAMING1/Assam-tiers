@@ -120,9 +120,9 @@ export default function App() {
         <div className="table-foot"><span>SHOWING {visible.length} ENTRIES</span><span>RANKINGS ARE COMMUNITY MANAGED</span></div>
       </section>
 
-      <section className="about" id="about"><div className="about-icon"><Trophy size={25}/></div><div><div className="eyebrow">BUILT FOR THE COMMUNITY</div><h2>SKILL HAS A <span>RANK.</span></h2><p>Crimson Tiers is an independent community leaderboard. Tier placements are managed by authorised staff. Respect players and keep competition fair.</p></div></section>
+      <section className="about" id="about"><div className="about-icon"><Trophy size={25}/></div><div><div className="eyebrow">BUILT FOR THE COMMUNITY</div><h2>SKILL HAS A <span>RANK.</span></h2><p>Assam Tiers is an independent community leaderboard. Tier placements are managed by authorised staff. Respect players and keep competition fair.</p></div></section>
     </main>
-    <footer><a className="brand footer-brand" href="#"><span className="brand-mark"><Swords size={17}/></span><span>CRIMSON<span className="red">TIERS</span></span></a><span>NOT AN OFFICIAL MINECRAFT PRODUCT.</span><span>© 2026 CRIMSON TIERS</span></footer>
+    <footer><a className="brand footer-brand" href="#"><span className="brand-mark"><Swords size={17}/></span><span>CRIMSON<span className="red">TIERS</span></span></a><span>NOT AN OFFICIAL MINECRAFT PRODUCT.</span><span>© 2026 Assam TIERS</span></footer>
 
     {adminOpen&&<div className="modal-backdrop" onMouseDown={e=>{if(e.target===e.currentTarget)setAdminOpen(false)}}><div className="modal">
       <div className="modal-head"><div><div className="eyebrow">RESTRICTED ACCESS</div><h3>{isAdmin?'ADMIN PANEL':'ADMIN LOGIN'}</h3></div><button className="close" onClick={()=>setAdminOpen(false)}><X/></button></div>
