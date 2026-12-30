@@ -361,7 +361,7 @@ export default function App() {
                     </td>
 
                     <td>
-                      <span className="region">{p.state || 'Assam'}</span>
+                      <span className="state">{p.state || 'Assam'}</span>
                     </td>
 
                     <td>{p.edition || 'Java'}</td>
