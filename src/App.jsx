@@ -104,7 +104,7 @@ export default function App() {
   const visible = useMemo(() => {
     return players
       .filter(p =>
-        p.gamemode === mode &&
+        (p.gamemode || '').toLowerCase() === mode.toLowerCase() &&
         (p.username || '').toLowerCase().includes(query.toLowerCase())
       )
       .sort((a, b) =>
